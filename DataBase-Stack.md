@@ -2,7 +2,7 @@
 
 * DB : sqlite3
 
-* User / Social-auth / JWT(Facebook)
+* User / Social-auth / JWT(kakao)
 * Party
     -  owner(ForeignKey) ,title(Char), timestamp(datetime), Party_participate(ManyToMany), Billing(ForeignKey), payment(Bool)
 * Party_participate
