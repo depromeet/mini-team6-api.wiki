@@ -3,11 +3,8 @@
 * DB : sqlite3
 
 * User / Social-auth / JWT(Facebook)
-* Board 
-    - title(Char), timestamp(datetime), party(ManyToMany), total(Integer), payment(Bool)
 * Party
+    -  owner(ForeignKey) ,title(Char), timestamp(datetime), Party_participate(ManyToMany), Billing(ForeignKey), payment(Bool)
+* Party_participate
     - joiner(ForeignKey), is_payment(Bool)
-
-
-***
 
